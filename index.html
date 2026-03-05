@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🌸 あゆ 卒業おめでとう 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Gentle Sakura Background -->
+    <div class="sakura-container" id="sakuraContainer"></div>
+    
+    <!-- Main Dashboard -->
+    <div class="dashboard">
+        <!-- Header with Date -->
+        <div class="header">
+            <div class="date-badge">06-03-2026</div>
+            <h1 class="grad-title">
+                <span class="grad-emoji">🎓</span>
+                <span class="title-text">ご卒業おめでとう</span>
+                <span class="grad-emoji">🎓</span>
+            </h1>
+            <p class="subtitle">Congratulations, Graduate!</p>
+        </div>
+        
+        <!-- Puzzle Card -->
+        <div class="card" id="puzzleCard">
+            <h2>✨ Arrange Ayu's Name ✨</h2>
+            <p class="instruction">高橋あゆ を並べ替えてね</p>
+            
+            <!-- Name Pieces -->
+            <div class="pieces-wrapper">
+                <div class="piece" draggable="true" data-value="高橋">高橋</div>
+                <div class="piece" draggable="true" data-value="あゆ">あゆ</div>
+                <div class="piece" draggable="true" data-value="Takahashi">Takahashi</div>
+                <div class="piece" draggable="true" data-value="Ayu">Ayu</div>
+            </div>
+            
+            <!-- Drop Area -->
+            <div class="drop-wrapper">
+                <p class="drop-hint">👇 Drop here 👇</p>
+                <div class="drop-area" id="dropArea"></div>
+            </div>
+            
+            <!-- Quick Arrange Buttons -->
+            <div class="quick-buttons">
+                <button class="btn-small" onclick="quickArrange('japanese')">
+                    <span>🇯🇵</span> 高橋 あゆ
+                </button>
+                <button class="btn-small" onclick="quickArrange('english')">
+                    <span>🇺🇸</span> Ayu Takahashi
+                </button>
+            </div>
+            
+            <!-- Check Button -->
+            <button class="btn-check" id="checkBtn" onclick="checkArrangement()">
+                <span>✨</span> Check & Celebrate <span>✨</span>
+            </button>
+        </div>
+        
+        <!-- Celebration Section (Hidden Initially) -->
+        <div class="celebration-section hidden" id="celebrationSection">
+            <!-- Floating Balloons -->
+            <div class="balloons">
+                <div class="balloon">🎈</div>
+                <div class="balloon">🎈</div>
+                <div class="balloon">🎈</div>
+                <div class="balloon">🎈</div>
+            </div>
+            
+            <!-- Live Dashboard -->
+            <div class="dashboard-card">
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-emoji">🎓</span>
+                        <span class="stat-num">2026</span>
+                        <span class="stat-label">Graduate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-emoji">🌸</span>
+                        <span class="stat-num" id="sakuraCount">0</span>
+                        <span class="stat-label">Sakura</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-emoji">💕</span>
+                        <span class="stat-num">∞</span>
+                        <span class="stat-label">Happiness</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Message Card (With Many Sweet Messages) -->
+            <div class="message-card" id="messageCard">
+                <div class="typing-container">
+                    <p id="typingMessage"></p>
+                </div>
+                
+                <div class="bilingual-box">
+                    <div class="english-msg" id="englishMsg"></div>
+                    <div class="japanese-msg" id="japaneseMsg"></div>
+                </div>
+                
+                <!-- Surya's Name in Both Languages -->
+                <div class="from-section">
+                    <span class="from-english">💝 From Surya</span>
+                    <span class="from-japanese">💝 スーリヤより</span>
+                </div>
+                
+                <!-- Graduation Date -->
+                <div class="grad-date">
+                    <span>📅 06-03-2026</span>
+                </div>
+            </div>
+            
+            <!-- Cute Stickers -->
+            <div class="stickers">
+                <span class="sticker">🐼</span>
+                <span class="sticker">🦊</span>
+                <span class="sticker">🐨</span>
+                <span class="sticker">🐧</span>
+                <span class="sticker">🌸</span>
+            </div>
+            
+            <!-- Gentle Confetti -->
+            <div class="confetti-container" id="confettiContainer"></div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>🌸 Click, Arrange & Smile! 🌸</p>
+        </div>
+    </div>
+    
+    <!-- GRADUATION MOMENT BY KOPIX - GENTLE GRADUATION MUSIC -->
+    <audio id="bgMusic" loop preload="auto">
+        <!-- Main music file - upload graduation-moment.mp3 to GitHub -->
+        <source src="graduation-moment.mp3" type="audio/mpeg">
+        
+        <!-- Backup gentle music in case main file doesn't load -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3" type="audio/mpeg">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+        
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Soft Sound Effects -->
+    <audio id="popSound" preload="auto">
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="successSound" preload="auto">
+        <source src="https://www.soundjay.com/misc/sounds/magic-chime-01.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
